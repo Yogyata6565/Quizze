@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bg-music" src="bg-music.mp3" loop preload="auto"></audio>
+  <div class="container">
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+    <h3 class="que">Question text</h3>
+
+    <div class="card">
+      <div class="option">
+        <input type="radio" id="opt1" name="ans" value="a">
+        <label for="opt1">Option 1</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="opt2" name="ans" value="b">
+        <label for="opt2">Option 2</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="opt3" name="ans" value="c">
+        <label for="opt3">Option 3</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="opt4" name="ans" value="d">
+        <label for="opt4">Option 4</label>
+      </div>
+
+      <div class="sub-btn">
+        <button id="sub-btn">Submit</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
